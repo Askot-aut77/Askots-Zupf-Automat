@@ -31,7 +31,9 @@ Ideal geeignet für **Angeln in Spielen** (z. B. *World of Warcraft*, *Minecraft
 
 ## 📸 Screenshot
 
-![Askot´s Zupf-Automat Oberfläche](screenshot.png)
+![Askot´s Zupf-Automat Oberfläche]
+
+<img width="439" height="937" alt="image" src="https://github.com/user-attachments/assets/aa3bb753-8d0f-4af1-afd6-bf797fba314d" />
 
 ---
 
