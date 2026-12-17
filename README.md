@@ -2,12 +2,13 @@
 
 Ein schlankes Windows-Tool zur Audio-gesteuerten Tastenautomatisierung. Das Programm überwacht den Sound deines Wiedergabegeräts oder gezielt einer einzelnen Anwendung aus dem Windows-Lautstärkemixer und löst bei Überschreiten einer einstellbaren Lautstärkeschwelle automatisch einen Tastendruck aus.
 
-Ideal geeignet für wiederholende Aufgaben, Anwendungen oder Singleplayer-Szenarien, die auf ein akustisches Signal reagieren.
+Das Programm ist **rein für Singleplayer-Spiele und lokale Anwendungen** gedacht, die auf ein akustisches Signal reagieren.
 
 ---
 
 ## ⚠️ Hinweis & Haftungsausschluss
 
+* **Nur für Singleplayer / Nicht für WoW:** Dieses Tool ist ausschließlich für **Singleplayer-Spiele** und lokale Test- oder Komfort-Szenarien konzipiert. In **World of Warcraft (WoW)** sowie in anderen Online- oder Multiplayer-Spielen, deren Nutzungsbedingungen Automatisierung verbieten, ist der Einsatz **nicht erlaubt**.
 * **Nutzung auf eigenes Risiko:** Die Verwendung dieses Programms erfolgt ausschließlich auf eigene Gefahr und Verantwortung.
 * **Keine Haftung:** Der Entwickler übernimmt keinerlei Haftung für etwaige Schäden, Kontosperrungen (Bans) oder sonstige Konsequenzen, die durch die Nutzung der Software entstehen.
 * **Eigenverantwortlicher Einsatz:** Wie und in welchem Zusammenhang das Programm eingesetzt wird, liegt außerhalb des Einflussbereichs des Entwicklers. Bitte prüfe vor der Verwendung selbstständig, ob der Einsatz eines solchen Tools in der jeweiligen Anwendung oder Umgebung erlaubt ist.
@@ -30,26 +31,6 @@ Ideal geeignet für wiederholende Aufgaben, Anwendungen oder Singleplayer-Szenar
 * **Intervall-Timer:**
   * Drückt in wählbaren Abständen (4 – 15 Minuten) eine zweite Taste (z. B. Leertaste), wartet 1,5 Sekunden und löst anschließend erneut die Haupttaste aus.
 * **Zeit-Limit & PC-Shutdown:**
-  * Schließt nach Ablauf einer einstellbaren Zeit (1:00 bis 5:00 Stunden im 15-Minuten-Takt) die aktive Anwendung (`Alt+F4`) und fährt den PC mit 60 Sekunden Vorwarnung (inkl. Abbruch-Option) herunter.
-* **Komfort-Funktionen:**
-  * Speichert alle gewählten Einstellungen automatisch in `askots_zupf_automat_config.json`.
-  * **Immer im Vordergrund** direkt über das 3-Striche-Menü (`☰`) zuschaltbar.
-  * Dark Mode & Light Mode sowie Umschaltung zwischen **Deutsch** und **Englisch**.
-  * Integrierter Auto-Updater über GitHub Releases sowie Link für den manuellen Download, falls das automatische Update einmal nicht greift.
+  * Schließt nach Ablauf einer einstellbaren Zeit (1:00 bis 5
 
----
-
-## 🚀 Verwendung
-
-1. Lade die aktuelle `Askots_Zupf-Automat_vX.XX.exe` unter **[Releases](../../releases)** herunter und starte sie (falls das automatische Update einmal nicht funktioniert, öffnet der GitHub-Eintrag im `☰`-Menü direkt die Releases-Seite zum manuellen Download).
-2. Wähle oben dein **Wiedergabegerät** (oder gezielt die gewünschte Anwendung aus dem Lautstärkemixer).
-3. Passe **Empfindlichkeit** und **Auslöse-Schwelle** an, sodass nur das gewünschte Geräusch die blaue Linie überschreitet.
-4. Lege deine gewünschte **Auslöse-Taste** fest (Standard: `E`).
-5. Klicke auf **START (Auslöser scharf schalten)**.
-
----
-
-## ☕ Unterstützung
-
-Wenn dir das Tool hilft oder Zeit spart, kannst du gerne einen Fisch auf **[Ko-fi](https://ko-fi.com/askot98294)** dalassen.
 
