@@ -1,4 +1,4 @@
-# 🎧 Askot´s Zupf-Automat
+# 🎧 Zupf-Automat
 
 Ein schlankes Windows-Tool zur Audio-gesteuerten Tastenautomatisierung. Das Programm überwacht den Sound deines Wiedergabegeräts oder gezielt einer einzelnen Anwendung aus dem Windows-Lautstärkemixer und löst bei Überschreiten einer einstellbaren Lautstärkeschwelle automatisch einen Tastendruck aus.
 
